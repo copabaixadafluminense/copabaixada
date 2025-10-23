@@ -1,0 +1,7 @@
+{
+  "name": "Copa Baixada Fluminense",
+  "description": "An application to manage athletes, teams, and games for the Copa Baixada Fluminense football tournament. It allows for athlete registration, team management, game attendance tracking, and reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
